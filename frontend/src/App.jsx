@@ -61,12 +61,12 @@ const projects = [
   },
   {
     name: 'Araku Webpage',
-    type: 'Earlier project · Travel destination website',
+    type: 'Earlier project · Static travel website',
     image: null,
     visual: 'araku',
     url: 'https://araku-webpage.onrender.com',
-    description: 'A travel website showcasing Araku Valley and helping visitors explore the destination.',
-    tags: ['Responsive website', 'Travel', 'Web design'],
+    description: 'A static Araku Valley website built with HTML and CSS, without a backend.',
+    tags: ['HTML', 'CSS', 'Static website'],
   },
 ];
 
@@ -239,9 +239,10 @@ export default function App() {
 
         <section className="contact-section section-shell" id="contact">
           <div className="contact-copy" data-reveal="bottom">
-            <p className="eyebrow">Connect</p>
+            <p className="eyebrow">FEEL FREE TO CONTACT</p>
             <h2>Have a good idea?<br /><span>Let’s build it.</span></h2>
             <p>I’m interested in useful products, thoughtful interfaces, and good collaboration.</p>
+            <a className="contact-email" href="mailto:aravindrajusobh@gmail.com">aravindrajusobh@gmail.com</a>
             <a className="button button-primary" href="/assets/resume.txt" download>Download resume <span aria-hidden="true">↓</span></a>
             <div className="social-links">
               <a href="https://github.com/aravindrajusobha-lang" target="_blank" rel="noreferrer">GitHub ↗</a>
