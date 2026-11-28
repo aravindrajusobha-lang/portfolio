@@ -1,0 +1,23 @@
+﻿YOUR NAME
+Frontend Developer
+Email: your.email@example.com | Location: Add your location | Portfolio: Add your URL
+
+PROFILE
+Frontend developer focused on responsive user interfaces, accessible experiences, and practical API integration. Comfortable working with JavaScript, TypeScript, React, HTML, and CSS.
+
+TECHNICAL SKILLS
+JavaScript · TypeScript · React.js · HTML · CSS · APIs · Git/GitHub · Copilot prompting · Frontend development · Backend/API integration
+
+SELECTED PROJECTS
+Aarogya-Drishti — Multilingual community health platform and care navigation experience.
+Lensora — Photography community and marketplace experience for creators and learners.
+CourseNest — Course discovery and learner registration platform.
+Split — Shared household bills dashboard and expense experience.
+
+EXPERIENCE
+Add your roles, dates, and impact here.
+
+EDUCATION
+Add your education here.
+
+Before sharing this file, replace the name, email, location, portfolio URL, experience, and education placeholders with your details.
