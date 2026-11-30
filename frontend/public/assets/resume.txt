@@ -1,23 +1,23 @@
-﻿YOUR NAME
+﻿ARAVIND RAJU SOBHA
 Frontend Developer
-Email: your.email@example.com | Location: Add your location | Portfolio: Add your URL
+Email: aravindrajusobh@gmail.com
+Location: India
 
 PROFILE
-Frontend developer focused on responsive user interfaces, accessible experiences, and practical API integration. Comfortable working with JavaScript, TypeScript, React, HTML, and CSS.
+Frontend developer focused on responsive interfaces, practical API integration, and clear user experiences. Works with JavaScript, TypeScript, React, HTML, and CSS.
 
 TECHNICAL SKILLS
-JavaScript · TypeScript · React.js · HTML · CSS · APIs · Git/GitHub · Copilot prompting · Frontend development · Backend/API integration
+Frontend: JavaScript, TypeScript, React.js, HTML, CSS
+Integration: REST APIs, frontend and backend integration
+Tools and practice: Git, GitHub, iterative delivery, accessible UI
 
 SELECTED PROJECTS
-Aarogya-Drishti — Multilingual community health platform and care navigation experience.
-Lensora — Photography community and marketplace experience for creators and learners.
-CourseNest — Course discovery and learner registration platform.
-Split — Shared household bills dashboard and expense experience.
-
-EXPERIENCE
-Add your roles, dates, and impact here.
+Aarogya-Drishti — Multilingual patient and community health platform.
+Body Care Gym — Responsive fitness website for programs and memberships.
+CourseNest — Learning platform registration and course discovery interface.
+Split — Shared household bills and expense dashboard.
+Fanora — Creator publishing and community platform.
+Araku Webpage — Static travel website built with HTML and CSS.
 
 EDUCATION
-Add your education here.
-
-Before sharing this file, replace the name, email, location, portfolio URL, experience, and education placeholders with your details.
+Bachelor of Technology, Computer Science and Engineering | 2022–2026

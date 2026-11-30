@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 
 const expertise = [
   { number: '01', title: 'Frontend Engineering', items: ['JavaScript', 'TypeScript', 'React.js', 'HTML & CSS'] },
@@ -25,12 +25,13 @@ const projects = [
     tags: ['React', 'Health tech', 'Responsive UI'],
   },
   {
-    name: 'Lensora',
-    type: 'Photography marketplace',
-    image: '/assets/projects/lensora.png',
-    alt: 'Lensora photography marketplace page',
-    description: 'A photography community experience for creators, learning, image discovery, and marketplace features.',
-    tags: ['HTML', 'CSS', 'JavaScript'],
+    name: 'Body Care Gym',
+    type: 'Fitness website',
+    image: '/assets/projects/gym-site.png',
+    url: 'https://gym-site-frontend-t5m7.vercel.app/',
+    alt: 'Body Care Gym homepage with fitness programs and membership links',
+    description: 'A responsive website for Body Care Gym, showcasing fitness programs, membership options, and contact information.',
+    tags: ['HTML', 'CSS', 'JavaScript', 'Responsive design'],
   },
   {
     name: 'CourseNest',
@@ -83,6 +84,7 @@ function SectionHeading({ eyebrow, title, copy }) {
 export default function App() {
   const [menuOpen, setMenuOpen] = useState(false);
   const [activeProject, setActiveProject] = useState(null);
+  const modalCloseRef = useRef(null);
 
   const moveSection = (direction) => {
     const sections = ['home', 'about', 'expertise', 'projects', 'build', 'contact'];
@@ -113,15 +115,22 @@ export default function App() {
 
   useEffect(() => {
     if (!activeProject) return undefined;
+    const previouslyFocused = document.activeElement;
     const closeOnEscape = (event) => {
       if (event.key === 'Escape') setActiveProject(null);
+      if (event.key === 'Tab') {
+        event.preventDefault();
+        modalCloseRef.current?.focus();
+      }
     };
     const previousOverflow = document.body.style.overflow;
     document.body.style.overflow = 'hidden';
     document.addEventListener('keydown', closeOnEscape);
+    modalCloseRef.current?.focus();
     return () => {
       document.body.style.overflow = previousOverflow;
       document.removeEventListener('keydown', closeOnEscape);
+      previouslyFocused?.focus?.();
     };
   }, [activeProject]);
 
@@ -173,7 +182,7 @@ export default function App() {
             <div className="portrait-float-tag portrait-float-tag-bottom" aria-hidden="true">Design <span>✦</span> Build</div>
             <div className="portrait-caption"><span className="caption-dot" /> Building for the web</div>
           </div>
-          <aside className="hero-stats" data-reveal="bottom"><p className="eyebrow">A quick overview</p><div><strong>04</strong><span>Featured projects</span></div><div><strong>10</strong><span>Core skills</span></div><div><strong>01</strong><span>Focus: useful interfaces</span></div></aside>
+          <aside className="hero-stats" data-reveal="bottom"><p className="eyebrow">A quick overview</p><div><strong>{String(projects.length).padStart(2, '0')}</strong><span>Featured projects</span></div><div><strong>{expertise.reduce((total, group) => total + group.items.length, 0)}</strong><span>Core capabilities</span></div><div><strong>01</strong><span>Focus: useful interfaces</span></div></aside>
         </section>
 
         <section className="about-section section-shell" id="about">
@@ -265,7 +274,7 @@ export default function App() {
       {activeProject && (
         <div className="project-modal-backdrop" role="presentation" onMouseDown={(event) => { if (event.target === event.currentTarget) setActiveProject(null); }}>
           <section className="project-modal" role="dialog" aria-modal="true" aria-labelledby="project-modal-title">
-            <button className="modal-close" type="button" aria-label="Close project preview" onClick={() => setActiveProject(null)}>×</button>
+            <button ref={modalCloseRef} className="modal-close" type="button" aria-label="Close project preview" onClick={() => setActiveProject(null)}>×</button>
             <img src={activeProject.image} alt={activeProject.alt} />
             <div className="modal-caption"><div><p className="project-type">{activeProject.type}</p><h2 id="project-modal-title">{activeProject.name}</h2><p>{activeProject.description}</p></div></div>
           </section>
