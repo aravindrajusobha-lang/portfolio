@@ -138,7 +138,7 @@ export default function App() {
     <>
       <header className="site-header">
         <nav className="nav-wrap" aria-label="Main navigation">
-          <a className="brand" href="#home" aria-label="Aravind Raju Sobha home">ARAVIND<span>.</span></a>
+          <a className="brand" href="#home" aria-label="Aravind Raju Sobha home">ARAVIND</a>
           <div className="nav-links" aria-label="Main links">
             <a href="#about">About</a><a href="#expertise">Expertise</a><a href="#projects">Projects</a><a href="#build">What I Build</a><a href="#contact">Contact</a>
           </div>
@@ -161,7 +161,7 @@ export default function App() {
         <section className="hero section-shell" id="home">
           <div className="hero-copy" data-reveal="left">
             <p className="eyebrow"><span className="status-dot" /> Frontend developer · Portfolio</p>
-            <h1><span className="hero-giant-name">ARAVIND.</span><span className="hero-role">Frontend Developer &amp; Product Interface Builder</span></h1>
+            <h1><span className="hero-giant-name">ARAVIND</span><span className="hero-role">Frontend Developer &amp; Product Interface Builder</span></h1>
             <p className="hero-intro">I build approachable web experiences that bring clear design and reliable technology together.</p>
             <ul className="hero-highlights"><li><span>＋</span> Responsive product interfaces</li><li><span>＋</span> Practical API integration</li><li><span>＋</span> Thoughtful user experiences</li></ul>
             <div className="hero-actions">
@@ -187,7 +187,6 @@ export default function App() {
 
         <section className="about-section section-shell" id="about">
           <div className="about-grid">
-            <div className="about-photo" data-reveal="left"><img src="/assets/profile.jpg" alt="Aravind Raju Sobha" /><span>Aravind Raju Sobha</span></div>
             <div className="about-detail" data-reveal="bottom">
               <p className="eyebrow">A little about me</p><h2>Good work starts with understanding people.</h2>
               <p className="about-lead">I enjoy turning complex ideas into simple, useful digital experiences.</p>
@@ -263,7 +262,7 @@ export default function App() {
         </section>
       </main>
 
-      <footer className="site-footer"><a className="brand" href="#home">ARAVIND<span>.</span></a><p>Designed with care · © {new Date().getFullYear()} Aravind Raju Sobha</p><a href="#home">Back to top ↑</a></footer>
+      <footer className="site-footer"><a className="brand" href="#home">ARAVIND</a><p>Designed with care · © {new Date().getFullYear()} Aravind Raju Sobha</p><a href="#home">Back to top ↑</a></footer>
 
       <nav className="section-controls" aria-label="Quick section navigation">
         <button type="button" onClick={() => moveSection(-1)} aria-label="Go to previous section">← <span>Back</span></button>
