@@ -153,7 +153,7 @@ export default function App() {
             <p className="eyebrow">Navigate</p>
             <a href="#about" onClick={() => setMenuOpen(false)}>About</a><a href="#expertise" onClick={() => setMenuOpen(false)}>Expertise</a><a href="#projects" onClick={() => setMenuOpen(false)}>Projects</a><a href="#build" onClick={() => setMenuOpen(false)}>What I Build</a><a href="#contact" onClick={() => setMenuOpen(false)}>Contact</a>
           </div>
-          <div className="drawer-aside"><span className="drawer-brand">ARAVIND<span>.</span></span><p>Frontend developer building thoughtful digital products.</p><a href="#contact" onClick={() => setMenuOpen(false)}>Let’s create something ↗</a></div>
+          <div className="drawer-aside"><span className="drawer-brand">ARAVIND</span><p>Frontend developer building thoughtful digital products.</p><a href="#contact" onClick={() => setMenuOpen(false)}>Let’s create something ↗</a></div>
         </aside>
       </header>
 
